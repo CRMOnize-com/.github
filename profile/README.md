@@ -11,25 +11,6 @@ Based in Egypt, we design for teams working in Arabic and English across the Mid
 
 ## Product ecosystem
 
-## Open source from our team: ToolOnize
-
-<a href="https://github.com/CRMOnize-com/toolonize"><img src="https://raw.githubusercontent.com/CRMOnize-com/toolonize/main/docs/images/logo-512.png" width="80" align="left" alt="ToolOnize logo"></a>
-
-**[ToolOnize](https://github.com/CRMOnize-com/toolonize)** is the developer workspace our engineering team uses every day to build CRMOnize's products. We release it free and open source for every developer. The terminals, SSH sessions and apps for each project live in one window that comes back exactly as you left it.
-
-<br clear="left">
-
-- **Survives anything.** Close the app, reboot or lose power: the same window, terminals, folders and output come back. Commands with side effects are never re-run on their own.
-- **One workspace per project.** Dev server, tests, git and server logs side by side in Grid, Focus, Tabs or Master + Stack layouts. Switching projects takes one click.
-- **SSH that just works.** Pick hosts from your `~/.ssh/config`, reconnect automatically when the connection drops, and copy and paste from tmux or vim on the server.
-- **Safe by design.** It finds the tools already on your machine without running them, and anything unusual waits for your review. No account, no telemetry, and every update is signed.
-- **Built for our region.** A full Arabic right-to-left interface next to English, on Linux and Windows.
-
-<a href="https://github.com/CRMOnize-com/toolonize"><img src="https://raw.githubusercontent.com/CRMOnize-com/toolonize/main/docs/images/workspace.png" alt="ToolOnize: a project workspace with four terminals and a project note" width="100%"></a>
-
-**[Download for Linux or Windows](https://github.com/CRMOnize-com/toolonize/releases/latest)** · [Source code](https://github.com/CRMOnize-com/toolonize) · [Report an issue](https://github.com/CRMOnize-com/toolonize/issues) · MIT / Apache-2.0
-
-
 ### Core products
 
 | Product | Work it supports |
@@ -66,5 +47,24 @@ In the planned Lead Miner–CRM workflow, a sales team can choose which qualifie
 ## Follow the first release
 
 The corporate website carries the status of each product. Teams interested in the first CRM release can register their interest or contact us about a workflow they would like to discuss.
+
+
+## Open source from our team: ToolOnize
+
+<a href="https://github.com/CRMOnize-com/toolonize"><img src="https://raw.githubusercontent.com/CRMOnize-com/toolonize/main/docs/images/logo-512.png" width="80" align="left" alt="ToolOnize logo"></a>
+
+**[ToolOnize](https://github.com/CRMOnize-com/toolonize)** is the developer workspace our engineering team uses every day to build CRMOnize's products. We release it free and open source for every developer. The terminals, SSH sessions and apps for each project live in one window that comes back exactly as you left it.
+
+<br clear="left">
+
+- **Survives anything.** Close the app, reboot or lose power: the same window, terminals, folders and output come back. Commands with side effects are never re-run on their own.
+- **One workspace per project.** Dev server, tests, git and server logs side by side in Grid, Focus, Tabs or Master + Stack layouts. Switching projects takes one click.
+- **SSH that just works.** Pick hosts from your `~/.ssh/config`, reconnect automatically when the connection drops, and copy and paste from tmux or vim on the server.
+- **Safe by design.** It finds the tools already on your machine without running them, and anything unusual waits for your review. No account, no telemetry, and every update is signed.
+- **Built for our region.** A full Arabic right-to-left interface next to English, on Linux and Windows.
+
+<a href="https://github.com/CRMOnize-com/toolonize"><img src="https://raw.githubusercontent.com/CRMOnize-com/toolonize/main/docs/images/workspace.png" alt="ToolOnize: a project workspace with four terminals and a project note" width="100%"></a>
+
+**[Download for Linux or Windows](https://github.com/CRMOnize-com/toolonize/releases/latest)** · [Source code](https://github.com/CRMOnize-com/toolonize) · [Report an issue](https://github.com/CRMOnize-com/toolonize/issues) · MIT / Apache-2.0
 
 [Website in English](https://crmonize.com/) · [Website in Arabic](https://crmonize.com/ar) · [CRM early access](https://crmonize.com/early-access) · [Contact the team](https://crmonize.com/contact)
