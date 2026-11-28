@@ -9,6 +9,8 @@ CRMOnize builds business software for the people who sell, support customers and
 
 Based in Egypt, we design for teams working in Arabic and English across the Middle East and North Africa.
 
+Alongside the platform, our engineering team releases open-source tools for developers, starting with **[ToolOnize](#open-source-from-our-team-toolonize)**.
+
 ## Product ecosystem
 
 ### Core products
@@ -44,11 +46,6 @@ In the planned Lead Miner–CRM workflow, a sales team can choose which qualifie
 
 [Engineering principles](https://github.com/CRMOnize-com/.github/blob/main/docs/engineering.md) · [Security and trust](https://crmonize.com/security)
 
-## Follow the first release
-
-The corporate website carries the status of each product. Teams interested in the first CRM release can register their interest or contact us about a workflow they would like to discuss.
-
-
 ## Open source from our team: ToolOnize
 
 <a href="https://github.com/CRMOnize-com/toolonize"><img src="https://raw.githubusercontent.com/CRMOnize-com/toolonize/main/docs/images/logo-512.png" width="80" align="left" alt="ToolOnize logo"></a>
@@ -66,5 +63,9 @@ The corporate website carries the status of each product. Teams interested in th
 <a href="https://github.com/CRMOnize-com/toolonize"><img src="https://raw.githubusercontent.com/CRMOnize-com/toolonize/main/docs/images/workspace.png" alt="ToolOnize: a project workspace with four terminals and a project note" width="100%"></a>
 
 **[Download for Linux or Windows](https://github.com/CRMOnize-com/toolonize/releases/latest)** · [Source code](https://github.com/CRMOnize-com/toolonize) · [Report an issue](https://github.com/CRMOnize-com/toolonize/issues) · MIT / Apache-2.0
+
+## Follow the first release
+
+The corporate website carries the status of each product. Teams interested in the first CRM release can register their interest or contact us about a workflow they would like to discuss.
 
 [Website in English](https://crmonize.com/) · [Website in Arabic](https://crmonize.com/ar) · [CRM early access](https://crmonize.com/early-access) · [Contact the team](https://crmonize.com/contact)
